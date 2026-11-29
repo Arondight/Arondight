@@ -48,26 +48,26 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    9 hrs 30 mins       ████████████████████░░░░░   79.17 % 
-C#                       1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-Markdown                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-XML                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-YAML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+Other                    8 hrs 7 mins        ███████████████████░░░░░░   75.18 % 
+C#                       1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Markdown                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
+XML                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Image (png)              11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 
 🔥 编辑器: 
-Pi                       9 hrs 44 mins       ████████████████████░░░░░   80.98 % 
-Vim                      2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
+Pi                       8 hrs 31 mins       ████████████████████░░░░░   78.90 % 
+Vim                      2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
 
 💻 操作系统: 
-Linux                    6 hrs               ████████████░░░░░░░░░░░░░   50.00 % 
-Windows                  5 hrs 54 mins       ████████████░░░░░░░░░░░░░   49.18 % 
-WSL                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+Linux                    5 hrs 53 mins       ██████████████░░░░░░░░░░░   54.47 % 
+Windows                  4 hrs 51 mins       ███████████░░░░░░░░░░░░░░   44.92 % 
+WSL                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 2 mins (16.96%)
+⏱ AI Coding Time: 2 hrs 2 mins (18.87%)
 
 ✍️ 466 lines written by AI, 43 lines written by hand (91.55% AI-written)
 
@@ -104,5 +104,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Arondight/Arondight/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-11-28 02:35:32 UTC
+ Last Updated on 2026-11-29 01:08:36 UTC
 <!--END_SECTION:waka-->
