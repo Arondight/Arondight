@@ -1,13 +1,13 @@
 # 关于我
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-963%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-963%20hrs%2040%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-30%20hrs%2043%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-2-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-985.96%20thousand%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-985.94%20thousand%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
@@ -25,8 +25,8 @@
 
 ```text
 🌞 早晨                     1191 commits        ██████░░░░░░░░░░░░░░░░░░░   23.43 % 
-🌆 白天                     1688 commits        ████████░░░░░░░░░░░░░░░░░   33.20 % 
-🌃 傍晚                     1804 commits        █████████░░░░░░░░░░░░░░░░   35.48 % 
+🌆 白天                     1688 commits        ████████░░░░░░░░░░░░░░░░░   33.21 % 
+🌃 傍晚                     1803 commits        █████████░░░░░░░░░░░░░░░░   35.47 % 
 🌙 晚上                     401 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
 ```
 📅 **星期二 时的我最有干劲** 
@@ -34,10 +34,10 @@
 ```text
 星期一                      827 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
 星期二                      846 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-星期三                      839 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
-星期四                      804 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
+星期三                      839 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+星期四                      804 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
 星期五                      579 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
-星期六                      524 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+星期六                      523 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
 星期日                      665 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
 ```
 
@@ -48,26 +48,25 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    8 hrs 7 mins        ███████████████████░░░░░░   75.18 % 
-C#                       1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-Markdown                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
-XML                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-Image (png)              11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+Other                    7 hrs 40 mins       ███████████████████░░░░░░   74.10 % 
+C#                       1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+Markdown                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+XML                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+Image (png)              11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
 
 🔥 编辑器: 
-Pi                       8 hrs 31 mins       ████████████████████░░░░░   78.90 % 
-Vim                      2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+Pi                       8 hrs 4 mins        ███████████████████░░░░░░   77.99 % 
+Vim                      2 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.01 % 
 
 💻 操作系统: 
-Linux                    5 hrs 53 mins       ██████████████░░░░░░░░░░░   54.47 % 
-Windows                  4 hrs 51 mins       ███████████░░░░░░░░░░░░░░   44.92 % 
-WSL                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Linux                    5 hrs 38 mins       ██████████████░░░░░░░░░░░   54.53 % 
+Windows                  4 hrs 42 mins       ███████████░░░░░░░░░░░░░░   45.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 2 mins (18.87%)
+⏱ AI Coding Time: 2 hrs 2 mins (19.68%)
 
 ✍️ 466 lines written by AI, 43 lines written by hand (91.55% AI-written)
 
@@ -104,5 +103,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Arondight/Arondight/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-11-29 01:08:36 UTC
+ Last Updated on 2026-11-30 01:54:45 UTC
 <!--END_SECTION:waka-->
