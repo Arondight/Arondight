@@ -1,9 +1,9 @@
 # 关于我
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-969%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-969%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-33%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-33%20hrs%2059%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-1-blue?style=flat)
 
@@ -48,43 +48,43 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    30 hrs 52 mins      █████████████████████░░░░   83.52 % 
-Bash                     1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-Markdown                 1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
-JavaScript               47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-Image (png)              38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+Other                    32 hrs 1 min        ████████████████████░░░░░   79.94 % 
+Markdown                 2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+C                        1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+Bash                     1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+YAML                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 🔥 编辑器: 
-Pi                       33 hrs 13 mins      ██████████████████████░░░   89.88 % 
-Vim                      3 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Pi                       33 hrs 59 mins      █████████████████████░░░░   84.86 % 
+Vim                      6 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
 
 💻 操作系统: 
-Linux                    20 hrs              ██████████████░░░░░░░░░░░   54.11 % 
-Windows                  10 hrs 17 mins      ███████░░░░░░░░░░░░░░░░░░   27.82 % 
-WSL                      6 hrs 40 mins       █████░░░░░░░░░░░░░░░░░░░░   18.06 % 
+Linux                    21 hrs 39 mins      ██████████████░░░░░░░░░░░   54.07 % 
+WSL                      11 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   28.10 % 
+Windows                  7 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 23 mins (9.19%)
+⏱ AI Coding Time: 5 hrs 38 mins (14.1%)
 
-✍️ 3,355 lines written by AI, 34 lines written by hand (99.0% AI-written)
+✍️ 6,187 lines written by AI, 43 lines written by hand (99.31% AI-written)
 
-🔤 1,951,988 Input Tokens, 400,256 Output Tokens
+🔤 3,293,045 Input Tokens, 889,936 Output Tokens
 
-💵 $205.69 Estimated AI Cost This Week
+💵 $283.73 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 99 AI Prompts
+🧠 11 AI Sessions, 155 AI Prompts
 
-Qwen                     2,504 lines         ██████████████████░░░░░░░   73.50 % 
-DeepSeek                 903 lines           ███████░░░░░░░░░░░░░░░░░░   26.50 % 
+Qwen                     5,114 lines         ████████████████████░░░░░   80.12 % 
+DeepSeek                 1,269 lines         █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.0% of written lines came from AI
-📝 Concise Prompter — average 68 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 0.99% of changed lines were hand-edited
+🤖 AI-Driven — 99.31% of written lines came from AI
+📝 Concise Prompter — average 56 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🚀 High AI Trust — 0.82% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
@@ -104,5 +104,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Arondight/Arondight/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-07 01:51:59 UTC
+ Last Updated on 2026-12-08 06:46:25 UTC
 <!--END_SECTION:waka-->
