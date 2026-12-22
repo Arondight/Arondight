@@ -13,7 +13,7 @@
 
 > 📦  使用了 4.5 MB GitHub 存储空间 
  > 
-> 🏆 594 个贡献，在 2026 年
+> 🏆 595 个贡献，在 2026 年
  > 
 > 🚫 不开放招聘
  > 
@@ -26,16 +26,16 @@
 ```text
 🌞 早晨                     1202 commits        ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
 🌆 白天                     1710 commits        ████████░░░░░░░░░░░░░░░░░   32.99 % 
-🌃 傍晚                     1810 commits        █████████░░░░░░░░░░░░░░░░   34.92 % 
+🌃 傍晚                     1811 commits        █████████░░░░░░░░░░░░░░░░   34.93 % 
 🌙 晚上                     461 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
 ```
 📅 **星期一 时的我最有干劲** 
 
 ```text
-星期一                      891 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+星期一                      892 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
 星期二                      851 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
-星期三                      840 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
-星期四                      814 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+星期三                      840 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+星期四                      814 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
 星期五                      581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
 星期六                      537 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
 星期日                      669 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
@@ -48,43 +48,41 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    11 hrs 56 mins      █████████████████░░░░░░░░   69.21 % 
-C#                       3 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
-Markdown                 1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-JSON                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
-PowerShell               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Other                    11 hrs 32 mins      ██████████████████░░░░░░░   72.93 % 
+C#                       3 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+JSON                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+Markdown                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+PowerShell               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 🔥 编辑器: 
-Pi                       15 hrs 11 mins      ██████████████████████░░░   88.05 % 
-Vim                      2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+Pi                       14 hrs 36 mins      ███████████████████████░░   92.27 % 
+Vim                      1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
 
 💻 操作系统: 
-Windows                  10 hrs 28 mins      ███████████████░░░░░░░░░░   60.66 % 
-WSL                      6 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   39.19 % 
-Linux                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Windows                  10 hrs 35 mins      █████████████████░░░░░░░░   66.92 % 
+WSL                      5 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   33.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 45 mins (10.22%)
+⏱ AI Coding Time: 57 mins (6.09%)
 
-✍️ 593 lines written by AI, 2 lines written by hand (99.66% AI-written)
+✍️ 365 lines written by AI, 2 lines written by hand (99.46% AI-written)
 
-🔤 698,966 Input Tokens, 204,298 Output Tokens
+🔤 89,884 Input Tokens, 126,471 Output Tokens
 
-💵 $291.34 Estimated AI Cost This Week
+💵 $104.05 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 44 AI Prompts
+🧠 7 AI Sessions, 29 AI Prompts
 
-DeepSeek                 594 lines           █████████████████████████   99.83 % 
-K                        1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+DeepSeek                 366 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.66% of written lines came from AI
-📝 Concise Prompter — average 29 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 11.19% of changed lines were hand-edited
+🤖 AI-Driven — 99.46% of written lines came from AI
+📝 Concise Prompter — average 28 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 17.01% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
@@ -104,5 +102,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Arondight/Arondight/master/assets/bar_graph.png)
 
 
- Last Updated on 2026-12-20 23:11:55 UTC
+ Last Updated on 2026-12-22 02:03:31 UTC
 <!--END_SECTION:waka-->
